@@ -560,6 +560,9 @@
     font-family: 'DM Mono', monospace;
     transition: color 0.2s;
     display: flex; align-items: center; gap: 4px;
+    position: relative;
+    z-index: 10;
+    pointer-events: auto !important;
   }
   .project-link:hover { color: var(--accent); }
   .project-title {
@@ -792,8 +795,8 @@
 </head>
 <body>
 
-<div class="cursor" id="cursor"></div>
-<div class="cursor-ring" id="cursorRing"></div>
+<div class="cursor" id="cursor" style="pointer-events:none!important;"></div>
+<div class="cursor-ring" id="cursorRing" style="pointer-events:none!important;"></div>
 
 <!-- NAV -->
 <nav>
